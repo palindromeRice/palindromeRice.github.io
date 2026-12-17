@@ -28,6 +28,7 @@
 - [Hybrid Model Approaches Toward Movie Recommendation Systems and Their Comparisons](https://link.springer.com/chapter/10.1007/978-981-99-6547-2_49): LNNS, 2024
 - [Unveiling Emotions Through Sentiment Analysis](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5023927): SSRN
 - [Gesture-Based Touchless Operations: MediaPipe, OpenCV](https://dergi.neu.edu.tr/index.php/aiit/article/view/799): AIIT
+- [Wavelet Transform Based Image Informatics and Applications: A Review](https://www.bbijtm.bpitindia.ac.in/docs/2022/Bodh_8_1_5.pdf): Bodh, 2022
 
 ## Projects
 

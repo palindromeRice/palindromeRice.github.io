@@ -73,6 +73,11 @@ permalink: /writing/
     <span class="blog-date">AIIT · 2023</span>
   </div>
 
+  <div class="blog-entry" data-type="blog">
+    <a href="https://www.bbijtm.bpitindia.ac.in/docs/2022/Bodh_8_1_5.pdf" class="blog-title" target="_blank" rel="noopener">Wavelet Transform Based Image Informatics and Applications: A Review</a>
+    <span class="blog-date">Bodh · 2022</span>
+  </div>
+
   <div class="blog-entry" data-type="articles">
     <a href="/writing/weight-repair/" class="blog-title">Looping in Qwen3.5-0.8B: A Published Weight Edit vs. Turning Thinking Off</a>
     <span class="blog-date">05/11/2026</span>
