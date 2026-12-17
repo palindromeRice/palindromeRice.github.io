@@ -24,7 +24,27 @@ permalink: /writing/
 
   <div class="blog-list" data-section="01">
   <div class="blog-entry" data-type="blog">
+    <a href="https://arxiv.org/abs/2612.12460" class="blog-title" target="_blank" rel="noopener">Beyond Single Positives: An Empirical Audit of Solution-Set Adaptation for Code Retrieval</a>
+    <span class="blog-date">arXiv · 2026</span>
+  </div>
+
+  <div class="blog-entry" data-type="blog">
+    <a href="https://arxiv.org/abs/2611.29578" class="blog-title" target="_blank" rel="noopener">Single-Coordinate Activation Steering for Controllable Social Stance in Language Models</a>
+    <span class="blog-date">arXiv · 2026</span>
+  </div>
+
+  <div class="blog-entry" data-type="blog">
+    <a href="https://arxiv.org/abs/2611.29577" class="blog-title" target="_blank" rel="noopener">LM2: Compiling a Language Model into Another Language Model&rsquo;s Weights</a>
+    <span class="blog-date">arXiv · 2026</span>
+  </div>
+
+  <div class="blog-entry" data-type="blog">
     <a href="https://arxiv.org/abs/2604.07272" class="blog-title" target="_blank" rel="noopener">ClickGuard: A Trustworthy Adaptive Fusion Framework for Clickbait Detection</a>
+    <span class="blog-date">arXiv · 2026</span>
+  </div>
+
+  <div class="blog-entry" data-type="blog">
+    <a href="https://arxiv.org/abs/2612.13931" class="blog-title" target="_blank" rel="noopener">A Text-Attentive GCN for Scholarly Paper Recommendation on the AMiner Citation Network</a>
     <span class="blog-date">arXiv · 2026</span>
   </div>
 

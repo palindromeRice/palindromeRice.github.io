@@ -18,7 +18,11 @@
 
 ## Papers
 
+- [Beyond Single Positives: An Empirical Audit of Solution-Set Adaptation for Code Retrieval](https://arxiv.org/abs/2612.12460): arXiv, 2026
+- [Single-Coordinate Activation Steering for Controllable Social Stance in Language Models](https://arxiv.org/abs/2611.29578): arXiv, 2026
+- [LM2: Compiling a Language Model into Another Language Model's Weights](https://arxiv.org/abs/2611.29577): arXiv, 2026
 - [ClickGuard: A Trustworthy Adaptive Fusion Framework for Clickbait Detection](https://arxiv.org/abs/2604.07272): arXiv, 2026
+- [A Text-Attentive GCN for Scholarly Paper Recommendation on the AMiner Citation Network](https://arxiv.org/abs/2612.13931): arXiv, 2026
 - [Skin Cancer Classification Using Ensemble of Deep Learning Models and Transfer Learning](https://doi.org/10.1007/978-3-032-30438-4_45): LNNS, 2026
 - [Decoding Sarcasm: Leveraging GloVe and LSTM for Accurate Sentiment Understanding](https://doi.org/10.1201/9781003654483-68): CRC Press, 2025
 - [Hybrid Model Approaches Toward Movie Recommendation Systems and Their Comparisons](https://link.springer.com/chapter/10.1007/978-981-99-6547-2_49): LNNS, 2024
